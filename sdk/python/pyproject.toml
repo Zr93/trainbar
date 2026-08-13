@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trainbar"
+version = "0.1.0"
+description = "Best-effort zero-dependency Python monitor for TrainBar"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+authors = [{ name = "TrainBar" }]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Operating System :: MacOS",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]

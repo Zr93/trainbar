@@ -1,0 +1,4 @@
+interface:
+  display_name: "Connect TrainBar"
+  short_description: "Add lightweight TrainBar monitoring to Python training loops"
+  default_prompt: "Use $connect-trainbar to add minimal TrainBar monitoring to this training script."

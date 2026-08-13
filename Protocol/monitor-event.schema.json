@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trainbar.local/schemas/monitor-event-v1.json",
+  "title": "TrainBar monitor event v1",
+  "type": "object",
+  "required": ["version", "type", "pid", "timestamp"],
+  "properties": {
+    "version": { "const": 1 },
+    "type": { "enum": ["start", "update", "finish"] },
+    "run_id": { "type": ["string", "null"] },
+    "pid": { "type": "integer", "minimum": 0 },
+    "parent_pid": { "type": ["integer", "null"], "minimum": 0 },
+    "name": { "type": ["string", "null"] },
+    "step": { "type": ["number", "null"] },
+    "total": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+    "unit": { "type": ["string", "null"] },
+    "speed_per_second": { "type": ["number", "null"] },
+    "metrics": {
+      "type": ["object", "null"],
+      "additionalProperties": { "type": "number" }
+    },
+    "status": {
+      "type": ["string", "null"],
+      "enum": ["running", "completed", "failed", "interrupted", null]
+    },
+    "message": { "type": ["string", "null"] },
+    "timestamp": { "type": "number", "minimum": 0 }
+  },
+  "additionalProperties": true
+}

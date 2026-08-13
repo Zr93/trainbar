@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Public-release audit
+        run: ./scripts/audit_public_release.sh
+      - name: Build and test
+        run: ./scripts/check.sh
+      - name: Validate skill
+        run: python3 scripts/validate_skill.py skills/connect-trainbar

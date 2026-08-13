@@ -1,0 +1,2 @@
+# Canonical fully pinned lock for the currently tested Python 3.9 arm64 env.
+-r requirements-py39-lock.txt

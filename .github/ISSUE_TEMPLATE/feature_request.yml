@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a focused improvement or compatibility target
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Area
+      options: [macOS app, Python SDK, Framework compatibility, Remote monitoring, Windows, Mobile companion, Documentation]
+    validations:
+      required: true

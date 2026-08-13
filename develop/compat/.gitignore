@@ -1,0 +1,6 @@
+# The compatibility environment and generated logs/results are local-only.
+.venv*/
+__pycache__/
+*.py[cod]
+results/*
+!results/.gitkeep
